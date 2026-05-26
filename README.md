@@ -400,6 +400,7 @@ A collection of awesome penetration testing resources
 * [MS Bulletin](https://technet.microsoft.com/en-us/security/bulletins) - Microsoft Security Bulletin
 * [MS Advisory](https://technet.microsoft.com/en-us/security/advisories) - Microsoft Security Advisories
 * [Inj3ct0r](http://www.1337day.com/) - Inj3ct0r Exploit Database
+* [CVE PoC Search](https://labs.jamessawyer.co.uk/cves/) - Search public GitHub proof-of-concept repositories by CVE identifier.
 * [Packet Storm](https://packetstormsecurity.com/) - Packet Storm Global Security Resource
 * [SecuriTeam](http://www.securiteam.com/) - Securiteam Vulnerability Information
 * [CXSecurity](http://cxsecurity.com/) - CSSecurity Bugtraq List
